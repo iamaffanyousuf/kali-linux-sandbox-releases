@@ -69,4 +69,4 @@ Feel free to open an issue or submit a pull request.
 
 ## License
 
-See the [LICENSE](LICENSE) file for licensing information.
+See the [LICENSE](LICENSE) file for licensing information. Too Lazy to add one yet
