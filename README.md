@@ -48,59 +48,10 @@ Download the latest Android APK from the project's GitHub Releases page.
 
 - Node.js
 - pnpm
-- Android Studio
+- Android Studio not that I use
 - Android SDK
 - Java JDK
 
-### Clone the repository
-
-```bash
-git clone YOUR_REPOSITORY_URL
-cd kali-linux-sandbox
-```
-
-### Install dependencies
-
-```bash
-pnpm install
-```
-
-### Run development server
-
-```bash
-pnpm dev
-```
-
-### Build the application
-
-```bash
-pnpm build
-```
-
-### Android setup
-
-```bash
-pnpm exec cap add android
-pnpm exec cap sync android
-```
-
-### Build APK
-
-```bash
-cd android
-```
-
-Windows:
-
-```powershell
-.\gradlew.bat assembleDebug
-```
-
-Release build:
-
-```powershell
-.\gradlew.bat assembleRelease
-```
 
 ## Security & Disclaimer
 
