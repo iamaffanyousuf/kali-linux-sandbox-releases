@@ -2,7 +2,7 @@
 
 **Explore the Kali Linux experience, right from your Android device.** <br />
 **(Optimized for Tablets - Use Tablets for better experience)** <br />
-**For Desktop - Visit: [Kalil Linux Sandbox](https://kali-linux-sandbox.vercel.app)**
+**For Desktop - Visit: <a href="https://kali-linux-sandbox.vercel.app" target="_blank" rel="noopener noreferrer">Kali Linux Sandbox</a>**
 
 Kali Linux Sandbox is an interactive, fully simulated Kali Linux environment built with TypeScript. It recreates the experience of working inside a Kali Linux terminal, with simulated commands, tools, and workflows in a mobile-friendly interface.
 
