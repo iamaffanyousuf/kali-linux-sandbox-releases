@@ -1,72 +1,75 @@
 # Kali Linux Sandbox
 
-**A Kali Linux sandbox environment for Android, powered by a web-based interface and Capacitor.**
+**Explore the Kali Linux experience, right from your Android device.**
 
-Kali Linux Sandbox brings a Kali-inspired Linux environment experience to Android through a modern, mobile-friendly application.
+Kali Linux Sandbox is an interactive, fully simulated Kali Linux environment built with TypeScript. It recreates the experience of working inside a Kali Linux terminal, with simulated commands, tools, and workflows in a mobile-friendly interface.
 
-Built with TypeScript and wrapped with Capacitor, the project aims to make a Linux sandbox interface accessible directly from an Android device.
+Designed for exploration, learning, and experimentation, it brings a Linux-inspired cybersecurity environment to your smartphone without requiring a real Linux installation.
 
-> **Note:** This application is not automatically equivalent to a full native Kali Linux installation. Actual Linux command execution, filesystem access, and tool availability depend on the sandbox implementation.
+> **Important:** This is a simulation, not an actual Kali Linux operating system. Commands and tools are simulated using TypeScript. It does not execute native Linux binaries or perform real penetration-testing operations.
 
 ## Features
 
-- **Mobile-first experience** — Designed to work on Android devices.
-- **Modern interface** — Built using TypeScript.
-- **Android support** — Packaged as a native Android application using Capacitor.
-- **Sandbox environment** — Provides an isolated environment interface.
-- **Open development** — Source code and releases available through GitHub.
+- **Interactive Terminal** — Experience a simulated Kali Linux command-line interface.
+- **Simulated Tools** — Explore simulated cybersecurity tools and their command workflows.
+- **Command Simulation** — Interact with commands and observe simulated outputs.
+- **Mobile Experience** — Designed for Android devices.
+- **No Linux Installation Required** — Explore the environment without setting up a Linux distribution.
+- **TypeScript Powered** — Simulation logic implemented using TypeScript.
 
 ## Screenshots
 
-<!-- Add application screenshots here -->
+<!-- Add screenshots of the application here -->
 
 ## Download
 
-Download the latest Android APK from the project's GitHub Releases page.
+Get the latest Android APK from GitHub Releases.
 
-**[Download Latest Release](../../releases/latest)**
+**[Download Latest Version](../../releases/latest)**
 
 ### Installation
 
-1. Download the latest APK.
-2. Open the downloaded APK on your Android device.
-3. Allow installation from unknown sources if Android asks.
-4. Complete installation and launch Kali Linux Sandbox.
+1. Download the APK from Releases.
+2. Open the downloaded APK.
+3. Allow installation from unknown sources if prompted.
+4. Install and launch Kali Linux Sandbox.
 
 ## Technology Stack
 
 | Technology | Purpose |
 |---|---|
-| TypeScript | Application development |
-| Capacitor | Android application wrapper |
-| Gradle | Android build system |
+| TypeScript | Simulation logic and application |
+| Capacitor | Android application packaging |
+| Gradle | Android builds |
 | pnpm | Package management |
 
-## Development Setup
+## Development
 
-### Prerequisites
+### Requirements
 
 - Node.js
 - pnpm
-- Android Studio not that I use
+- Android Studio (for Android builds)
 - Android SDK
 - Java JDK
 
 
-## Security & Disclaimer
+## Disclaimer
 
-This project is intended for educational, development, and sandbox experimentation purposes.
+Kali Linux Sandbox is an independent simulation project created for educational and experimental purposes.
 
-- The application should not be assumed to provide a complete Kali Linux operating system.
-- Available functionality depends on the implemented sandbox backend.
-- Users are responsible for ensuring their activities comply with applicable laws and regulations.
+- It is not an official Kali Linux product.
+- It does not contain or run the actual Kali Linux operating system.
+- All commands, tools, and outputs are simulated.
+- It does not perform actual security assessments, network attacks, or penetration testing.
+- Kali Linux and related trademarks belong to their respective owners.
 
 ## Contributing
 
-Contributions, bug reports, and feature suggestions are welcome.
+Contributions, suggestions, and bug reports are welcome.
 
 Feel free to open an issue or submit a pull request.
 
 ## License
 
-See the [LICENSE](LICENSE) file for licensing information. Too Lazy to add one yet
+See the [LICENSE](LICENSE) file for licensing information. Too lazy to add one yet
