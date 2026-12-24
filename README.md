@@ -6,7 +6,7 @@ Kali Linux Sandbox is an interactive, fully simulated Kali Linux environment bui
 
 Designed for exploration, learning, and experimentation, it brings a Linux-inspired cybersecurity environment to your smartphone without requiring a real Linux installation.
 
-> **Important:** This is a simulation, not an actual Kali Linux operating system. Commands and tools are simulated using TypeScript. It does not execute native Linux binaries or perform real penetration-testing operations.
+> **Important:** This is a simulation, not an actual Kali Linux operating system. Commands and tools are simulated using TypeScript. It does not execute native Linux binaries or perform real penetration-testing operations. It simulates actual working on simulated networks and subnets for experience and practice without exposing to real network
 
 ## Features
 
